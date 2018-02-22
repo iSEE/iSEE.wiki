@@ -14,3 +14,7 @@ Classes and functions specifically implemented in _iSEE_ and exported to the use
 * `assayColorMap`
 * `redDimPlotDefaults`
 * `modeGating`
+
+Built-in values _should_be marked-up, examples include:
+* `NA_character`
+* `NULL`
