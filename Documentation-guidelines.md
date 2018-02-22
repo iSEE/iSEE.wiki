@@ -19,7 +19,7 @@ Built-in values _should_be marked-up, examples include:
 * `NA_character`
 * `NULL`
 
-## `all_memory`
+## `all_memory` / `param_choices `
 
 Refer to `all_memory` as 'settings for each individual panel'.
 By consequence, refer to `param_choices` argument as 'input settings for the current panel' (not 'arguments', not 'plot').
