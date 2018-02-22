@@ -18,3 +18,8 @@ Classes and functions specifically implemented in _iSEE_ and exported to the use
 Built-in values _should_be marked-up, examples include:
 * `NA_character`
 * `NULL`
+
+## `all_memory`
+
+Refer to `all_memory` as 'settings for each individual panel'.
+By consequence, refer to `param_choices` argument as 'input settings for the current panel' (not 'arguments', not 'plot').
