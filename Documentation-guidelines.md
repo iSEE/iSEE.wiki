@@ -9,6 +9,7 @@ Common classes and functions should **not** be marked up, unless explicitly refe
 * data.frame
 
 Classes and functions specifically implemented in _iSEE_ and exported to the user environment _should_ be marked up, for instance:
+* `iSEE`
 * `ExperimentColorMap`
 * `assayColorMap`
 * `redDimPlotDefaults`
