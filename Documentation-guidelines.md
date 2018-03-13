@@ -2,18 +2,23 @@
 
 ## Use of `\code{}`
 
-Common classes and functions should **not** be marked up, unless explicitly referring to the user action of making or calling them. Examples are:
-* DataFrame
+References to common R classes should **not** be marked up. Examples are:
 * list
 * character
 * data.frame
 
-Classes and functions specifically implemented in _iSEE_ and exported to the user environment _should_ be marked up, for instance:
-* `iSEE`
+Bioconductor- or _iSEE_-specific classes should be marked up with `\linkS4class` upon their first mention in a given documentation page. This includes:
+* `DataFrame`
+* `SummarizedExperiment`
 * `ExperimentColorMap`
-* `assayColorMap`
-* `redDimPlotDefaults`
-* `modeGating`
+* `SingleCellExperiment`
+
+All functions _should_ be marked up, for instance:
+* `iSEE()`
+* `assayColorMap()`
+* `redDimPlotDefaults()`
+* `modeGating()`
+* `ExperimentColorMap()` (i.e., the constructor for the ECM)
 
 Built-in values _should_be marked-up, examples include:
 * `NA_character`
