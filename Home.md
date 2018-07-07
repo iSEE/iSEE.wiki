@@ -4,3 +4,4 @@ Welcome to the _iSEE_ wiki!
 
 Useful resources for contributors are listed below:
 * [Documentation guidelines](Documentation-guidelines)
+* [Automated Docker build](Docker-image)
