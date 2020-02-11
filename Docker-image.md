@@ -1,7 +1,27 @@
-A Docker automatic build was set up at https://hub.docker.com/r/csoneson/isee/.
+A Docker automated build was set up at https://hub.docker.com/r/iseedevelopers/isee/
 
-This automatic build is triggered by every push on the [master](https://github.com/csoneson/iSEE/tree/master) branch of this GitHub repository, and builds a [Docker image](https://docs.docker.com/glossary/?term=image) that contains an environment including the latest version of the _iSEE_ package and all of its dependencies.
+# Tags
 
-The Docker image is released under the non-default 'master' tag (default is 'latest'), to match the name of the branch on this GitHub repository. This is important for users who wish to build other Docker images that use this one as their [parent image](https://docs.docker.com/glossary/?term=parent%20image), for instance to distribute standalone _iSEE_ applications preloaded and configured for individual data sets. Namely, those downstream images need to state `FROM csoneson/isee:master` in their [Dockerfile](https://docs.docker.com/glossary/?term=Dockerfile) to refer to the non-default tag. Examples are available at https://github.com/LTLA/iSEE2018/tree/master/tours.
+## latest
 
-Note that the automatic build was set up to look for the required Dockerfile in the non-default `inst/extdata/` subfolder of the repository (default location is the root `/` of the repository). Here, this allows the Dockerfile to be kept alongside the `install_iSEE.R` script that it runs during the automatic build.
+The tag `latest` distributes the _iSEE_ package installed from the `master` branch of this repository, along with all dependencies installed from the `devel` branch of [Bioconductor](https://bioconductor.org/).
+
+## RELEASE_x_x
+
+From Bioconductor release 3.10, branches following the pattern `RELEASE_x_x` distribute the _iSEE_ package and all its dependencies installed from the corresponding release branch of [Bioconductor](https://bioconductor.org/)
+
+# Usage
+
+To use the latest version of _iSEE_, corresponding to the `master` branch of this repository, the [Dockerfile](https://docs.docker.com/glossary/?term=Dockerfile) should declare the [parent image](https://docs.docker.com/glossary/?term=parent%20image) as:
+
+```
+FROM iseedevelopers/isee:latest
+```
+
+Alternatively, it is possible to use the version of _iSEE_ corresponding to a specific version of Bioconductor, for instance:
+
+```
+FROM iseedevelopers/isee:RELEASE_3_10
+```
+
+Examples of images built from the `iseedevelopers/isee` image are available at https://github.com/LTLA/iSEE2018/tree/master/tours.
