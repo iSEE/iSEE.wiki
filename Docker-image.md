@@ -24,4 +24,4 @@ Alternatively, it is possible to use the version of _iSEE_ corresponding to a sp
 FROM iseedevelopers/isee:RELEASE_3_10
 ```
 
-Examples of images built from the `iseedevelopers/isee` image are available at https://github.com/LTLA/iSEE2018/tree/master/tours.
+Examples of images built from the `iseedevelopers/isee` image are available at https://github.com/iSEE/iSEE2018/tree/master/tours/
