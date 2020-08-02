@@ -8,6 +8,7 @@ References to collapsible boxes, UI inputs, and input choices should be italicis
 
 ```html
 The <i>Data parameters</i> box.
+Click on <i>Column data</i> to stratify values by a column metadata field.
 Choices for incoming selections are: <i>Active</i>, <i>Union</i>, and <i>Saved</i>.
 ```
 
