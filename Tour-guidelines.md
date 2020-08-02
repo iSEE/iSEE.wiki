@@ -13,5 +13,5 @@ Choices for incoming selections are: <i>Active</i>, <i>Union</i>, and <i>Saved</
 
 Actions suggested 
 ```html
-<br/><br/><strong>Action:</strong> click on this box to open up available options."
+<br/><br/><strong>Action:</strong> click on this box to open up available options.
 ```
