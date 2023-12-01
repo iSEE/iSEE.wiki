@@ -18,7 +18,7 @@ All functions _should_ be marked up, for instance:
 * `modeGating()`
 * `ExperimentColorMap()` (i.e., the constructor for the ECM)
 
-Built-in values _should_be marked-up, examples include:
+Built-in values _should_ be marked-up, examples include:
 * `NA_character`
 * `NULL`
 
